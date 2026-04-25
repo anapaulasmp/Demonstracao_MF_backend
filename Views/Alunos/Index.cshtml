@@ -1,0 +1,55 @@
+﻿@{
+    ViewData["Title"] = "Listagem de Alunos";
+}
+<div class="text-center">
+    <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+        <a class=" btn btn-primary" role="button" asp-controller="Alunos" asp-action="Criar"> Adicionar novo aluno   </a>
+        <br>
+    </div>
+    <h1 class="display-4"> Listagem de Alunos </h1>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col"> Nome </th>
+                <th scope="col"> Telefone </th>
+                <th scope="col"> Email </th>
+                <th scope="col"> Matrícula</th>
+                <th scope="col"> Data de Nascimento </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">1</th>
+                <td> Ana Paula Palmeira</td>
+                <td>00102030405</td>
+                <td>anapaula@gmail.com</td>
+                <td>123456</td>
+                <td>01/01/2001</td>
+                <td>
+                    <div class="btn-group" role="group">
+                        <a role="button" class="btn btn-primary" asp-controller="Alunos" asp-action="Editar">Editar</a>
+                        <a role="button" class="btn btn-danger" asp-controller="Alunos" asp-action="ApagarConfirmacao">Apagar</a>
+
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <th scope="row">2</th>
+                <td> João da Silva </td>
+                <td>010908070605</td>
+                <td>joaosilva@gmail.com</td>
+                <td>098765</td>
+                <td>02/02/2002 </td>
+                <td>
+                    <div class="btn-group" role="group">
+                        <a role="button" class="btn btn-primary" asp-controller="Alunos" asp-action="Editar">Editar</a>
+                        <a role="button" class="btn btn-danger" asp-controller="Alunos" asp-action="ApagarConfirmacao">Apagar</a>
+
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
