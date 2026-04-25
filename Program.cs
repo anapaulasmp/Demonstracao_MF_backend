@@ -1,3 +1,6 @@
+using Demonstracao_MF_backend.Models;
+using Microsoft.EntityFrameworkCore;
+
 namespace Demonstracao_MF_backend
 {
     public class Program
@@ -10,6 +13,9 @@ namespace Demonstracao_MF_backend
             builder.Services.AddControllersWithViews();
 
             builder.Services.AddRazorPages().AddRazorRuntimeCompilation();
+
+            builder.Services.AddDbContext<AppDbContext>(options =>
+                options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));  
 
             var app = builder.Build();
 
